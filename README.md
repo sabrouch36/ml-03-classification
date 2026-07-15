@@ -83,8 +83,7 @@ open a machine terminal in your `Repos` folder:
 
 ```shell
 # Replace username with YOUR GitHub username.
-git clone https://github.com/username/ml-03-classification
-
+git clone https://github.com/sabrouch36/ml-03-classification
 cd ml-03-classification
 code .
 ```
