@@ -230,3 +230,74 @@ Generated outputs:
 - `outputs/class_distribution_sabri.png`
 - `outputs/confusion_matrix_sabri.png`
 - `outputs/decision_tree_sabri.png`
+
+## Phase 5: Custom Diabetes Classification Project
+
+For my custom project, I applied the classification techniques from the example to a diabetes risk classification problem.
+
+The project uses 21 health, lifestyle, and demographic features to classify survey participants as:
+
+- `0` = No Diabetes
+- `1` = Diabetes
+
+The original dataset contained 70,692 records. I removed 1,635 duplicate records, leaving 69,057 clean records for modeling.
+
+### Modeling Approach
+
+I used a `DecisionTreeClassifier` and divided the data into stratified training, validation, and testing sets.
+
+The project compared tree depths from 2 through 12 and selected the best depth using validation F1-score and recall.
+
+The final model used:
+
+- Maximum tree depth: `8`
+- Minimum samples per leaf: `50`
+- Random state: `42`
+
+### Final Results
+
+| Metric | Result |
+| --- | ---: |
+| Accuracy | 73.3% |
+| Diabetes precision | 71.4% |
+| Diabetes recall | 79.1% |
+| Diabetes F1-score | 75.1% |
+
+The model detected approximately 79% of the diabetes cases in the unseen test data.
+
+The most influential model features were:
+
+1. High blood pressure
+2. General health
+3. Body mass index
+4. Age
+5. High cholesterol
+
+Feature importance explains how the Decision Tree used the predictors. It does not establish medical causation.
+
+### Key Visualizations
+
+#### Confusion Matrix
+
+![Diabetes Classification Confusion Matrix](./docs/images/diabetes_confusion_matrix_sabri.png)
+
+#### Feature Importance
+
+![Diabetes Feature Importance](./docs/images/diabetes_feature_importance_sabri.png)
+
+#### Tree Depth Comparison
+
+![Decision Tree Depth Comparison](./docs/images/diabetes_depth_comparison_sabri.png)
+
+### Run the Custom Project
+
+```shell
+uv run python -m mlstudio.app_diabetes_sabri
+Project Files
+./notebooks/ml_03_diabetes_sabri.ipynb
+./docs/diabetes-project.md
+src/mlstudio/app_diabetes_sabri.py
+outputs/diabetes_predictions_sabri.csv
+outputs/diabetes_feature_importance_sabri.csv
+
+This project is an educational machine learning example and is not a medical diagnosis tool.

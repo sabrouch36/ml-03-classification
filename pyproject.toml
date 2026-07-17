@@ -10,7 +10,11 @@
 # ============================================================
 
 [project]
-name = "ml-03-classification" # CUSTOM: Package distribution name (use lowercase and dashes).
+name = "ml-03-classification"
+description = "Classification models and a custom diabetes risk classification project."
+authors = [
+    { name = "Sabri Hamdaoui" },
+]
 readme = "README.md"
 requires-python = ">=3.14"
 version = "0.1.0"
@@ -27,7 +31,11 @@ dependencies = [
     "seaborn",   # statistical data visualization built on matplotlib
     "matplotlib" # plotting library for static, animated, and interactive visualizations in Python
 ]
-
+[project.urls]
+Homepage = "https://sabrouch36.github.io/ml-03-classification/"
+Repository = "https://github.com/sabrouch36/ml-03-classification"
+Documentation = "https://sabrouch36.github.io/ml-03-classification/"
+Notebook = "https://github.com/sabrouch36/ml-03-classification/blob/main/notebooks/ml_03_diabetes_sabri.ipynb"
 [project.optional-dependencies]
 dev = [
     # WHY: Only used during development, not required for running the package.
