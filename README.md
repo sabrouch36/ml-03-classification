@@ -223,9 +223,10 @@ Run the modified project with:
 
 ```shell
 uv run python -m mlstudio.app_sabri
+```
 
 Generated outputs:
 
-outputs/class_distribution_sabri.png
-outputs/confusion_matrix_sabri.png
-outputs/decision_tree_sabri.png
+- `outputs/class_distribution_sabri.png`
+- `outputs/confusion_matrix_sabri.png`
+- `outputs/decision_tree_sabri.png`
