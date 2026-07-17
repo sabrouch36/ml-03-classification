@@ -199,3 +199,33 @@ Additional project instructions, terms, and notes:
 ## License
 
 [MIT](./LICENSE)
+
+## Phase 4: Technical Modification
+
+For my technical modification, I converted the student score regression example into a classification project.
+
+The modified project:
+
+- Creates a new `pass_status` target from the original score column.
+- Classifies students with a score of 70 or higher as `Pass`.
+- Classifies students below 70 as `Needs Improvement`.
+- Uses a `DecisionTreeClassifier` with a maximum depth of 3.
+- Reports accuracy and a classification report.
+- Predicts the class of one new student.
+- Creates and saves a class distribution chart, confusion matrix, and decision tree visualization.
+
+I made this change because classification is the main focus of this module, and the two outcome categories make the results easy to interpret.
+
+After running the project, the workflow completed successfully. The dataset contained 7 students classified as Pass and 3 classified as Needs Improvement. The decision tree primarily used the
+ number of practice quizzes to separate the two classes.
+
+Run the modified project with:
+
+```shell
+uv run python -m mlstudio.app_sabri
+
+Generated outputs:
+
+outputs/class_distribution_sabri.png
+outputs/confusion_matrix_sabri.png
+outputs/decision_tree_sabri.png
